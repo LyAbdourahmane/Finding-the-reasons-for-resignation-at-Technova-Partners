@@ -106,7 +106,7 @@ jupyter lab
 
 ### 3. **Modélisation stratégique finale**
 
-* Gestion du **déséquilibre des classes** (SMOTETomek – Imblearn).
+* Gestion du **déséquilibre des classes** (SMOTETomek, Imblearn).
 * Algorithmes testés : Gradient Boosting, Balanced Random Forest, Logistic Regression.
 * **Gradient Boosting** retenu pour son **équilibre entre rappel et précision**.
 * Performances :
